@@ -4,9 +4,9 @@
 HTMLファイル1つで動き、インストールやサーバーは要りません。
 
 <p>
-  <img src="docs/timetable.png" width="240" alt="時間割の画面">
-  <img src="docs/attendance.png" width="240" alt="出席の画面">
-  <img src="docs/exam.png" width="240" alt="試験・成績評価の画面">
+  <img src="timetable.png" width="240" alt="時間割の画面">
+  <img src="attendance.png" width="240" alt="出席の画面">
+  <img src="exam.png" width="240" alt="試験・成績評価の画面">
 </p>
 
 ## 作った理由
